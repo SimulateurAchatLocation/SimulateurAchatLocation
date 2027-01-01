@@ -608,7 +608,7 @@ function runTaxSimulationTwo() {
 
     if (eligible1 || eligible2) {
       if (revenuNetGlobal <= 18059) return 2884;
-      if (revenuNetGlobal <= 290550 && revenuNetGlobal > 18059) return 1442;
+      if (revenuNetGlobal <= 29055 && revenuNetGlobal > 18059) return 1442;
       return 0;
     }
 
