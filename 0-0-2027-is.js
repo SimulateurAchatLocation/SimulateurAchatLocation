@@ -470,7 +470,7 @@ function runTaxSimulationOne() {
 
   // Étape 12 : Décote
   // let decote = ImpotApresPlafRaw <= 2022 ? Math.max(915 - ImpotApresPlafRaw * 0.4525, 0) : 0;
-  let decote = ImpotApresPlafRaw <= 20222 ? Math.min(915 - ImpotApresPlafRaw * 0.4525, ImpotApresPlafRaw) : 0;
+  let decote = ImpotApresPlafRaw <= 2022 ? Math.min(915 - ImpotApresPlafRaw * 0.4525, ImpotApresPlafRaw) : 0;
   // const decote = ImpotApresPlaf <= 2022 ? -Math.min(915 + ImpotApresPlaf * 0.4525, 0) : 0;
 
   // Étape 13 : Réduction min
